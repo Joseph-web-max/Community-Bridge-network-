@@ -1,0 +1,39 @@
+project_id = "communitybridge-network"
+
+# These public endpoints authenticate the incoming provider request themselves.
+[functions.community-intake]
+verify_jwt = false
+[functions.community-status]
+verify_jwt = false
+[functions.ussd-gateway]
+verify_jwt = false
+[functions.email-inbound]
+verify_jwt = false
+[functions.social-webhook]
+verify_jwt = false
+[functions.twilio-inbound]
+verify_jwt = false
+
+# All staff-only functions keep Supabase JWT verification enabled.
+[functions.integration-status]
+verify_jwt = true
+[functions.incident-triage]
+verify_jwt = true
+[functions.route-planner]
+verify_jwt = true
+[functions.notify-dispatch]
+verify_jwt = true
+
+# CommunityBridge public citizen services
+[functions.community-directory]
+verify_jwt = false
+[functions.community-advice]
+verify_jwt = false
+[functions.community-route]
+verify_jwt = false
+[functions.community-evidence]
+verify_jwt = false
+[functions.community-evidence-access]
+verify_jwt = true
+[functions.community-map]
+verify_jwt = false
