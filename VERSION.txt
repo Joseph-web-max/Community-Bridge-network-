@@ -1,7 +1,4 @@
 CommunityBridge Network
-Release: 3.0.1
-Release date: 2026-12-03
-Product type: Multi-sector national-ready community services, incident reporting, partner coordination, operational intelligence and institutional response platform
-Public portal: community.html
-Institutional workspace: index.html
-Architecture: Additive V3 data layer over retained V1.1/V2 schemas; tenant-scoped Supabase backend; modular static frontend; PWA shell/offline public report queue
+Release: 3.0.2
+Release date: 3 December 2026
+Patch: organisation creation, UUID generation, organisation profile setup, administrator team panel, Supabase migration and cache refresh.

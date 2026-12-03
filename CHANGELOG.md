@@ -1,3 +1,14 @@
+## CommunityBridge Network 3.0.2 — 3 December 2026
+
+- Added organisation creation with required name and optional region, official website, public email, emergency phone, languages and coverage areas.
+- Added atomic Supabase RPC to generate an organisation UUID, assign the creator as first administrator, and save the initial organisation profile.
+- Added explicit creation status and actionable database-migration errors.
+- Added UUID display/copy, join-code display/rotation and administrator team management in Settings & team.
+- Saving the institution profile now also updates the organisation's primary display name.
+- Added migration `202612030003_organisation_management.sql`; existing operational records are preserved.
+- Prefilled the public frontend configuration using the Supabase project URL and publishable key supplied for this deployment; left `publicOrgId` blank until organisation creation.
+- Bumped the service-worker cache version to force clients onto the updated organisation-management interface.
+
 # CommunityBridge changelog
 
 ## CommunityBridge Network 3.0.1 — 3 December 2026

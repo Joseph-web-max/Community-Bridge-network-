@@ -1,6 +1,6 @@
-# CommunityBridge Network 3.0.1 — start here
+# CommunityBridge Network 3.0.2 — start here
 
-> **3.0.1 patch note:** This patch fixes the Specialist monitoring & platform tools sidebar control and refreshes the PWA shell cache. It does not introduce a new database migration. For an existing 3.0.0 deployment, replace `index.html` and `service-worker.js` with the 3.0.1 versions, publish both files, then reload the site after the service worker updates. The full clean-install / existing-V2 database instructions below are unchanged.
+> **3.0.2 patch note:** This release adds a complete organisation-creation flow, database-generated organisation UUIDs, initial organisation details, and an administrator panel showing the UUID, join code and team roles. It adds `supabase/migrations/202612030003_organisation_management.sql`. For an existing 3.0.1 deployment, run that migration once in the Supabase SQL Editor, then replace `index.html`, `config.js`, `service-worker.js` and `v2-modules.js` in the website repository. The migration is additive and preserves existing organisation records.
 
 This release transforms the FloodBridge V2 project into **CommunityBridge Network**, a multi-sector community services, incident-reporting and institutional-response platform. Flood monitoring is retained as one specialist capability; it is no longer the product's identity.
 
@@ -14,6 +14,7 @@ The archive is **software-ready, not pre-connected**. It does not contain your S
 2. `supabase/migrations/202611230001_institutional_v2.sql`
 3. `supabase/migrations/202612030001_communitybridge_network.sql`
 4. `supabase/migrations/202612030002_communitybridge_3.sql`
+5. `supabase/migrations/202612030003_organisation_management.sql`
 
 **B. You already deployed the uploaded FloodBridge V2 Institutional Edition:** Back up the existing Supabase project first. If the V2 institutional migration has already been applied, run `supabase/migrations/202612030002_communitybridge_3.sql` after confirming that `202612030001_communitybridge_network.sql` is already applied. If the 2.2 migration is not applied, apply it first, then the 3.0 migration. Do not rerun `supabase/schema.sql` or `202611230001_institutional_v2.sql` on the live database. The 3.0 migration is additive and preserves existing incident records and identifiers.
 
